@@ -52,8 +52,8 @@ A modern, interactive analytics dashboard for voice agent call centers built wit
 
 ```bash
 # Clone the repository
-git clone https://github.com/s-gowtham-d/confluencr-assessment.git
-cd confluencr-assessment/frontend
+git clone https://github.com/s-gowtham-d/analytics-dashboard-fe-supabase.git
+cd analytics-dashboard-fe-supabase
 
 # Install dependencies
 npm install
@@ -108,7 +108,7 @@ Visit **http://localhost:5173**
 ## 📁 Project Structure
 
 ```
-frontend/
+analytics-dashboard-fe-supabase/
 ├── src/
 │   ├── components/           # React components
 │   │   ├── Header.tsx        # App header with branding
